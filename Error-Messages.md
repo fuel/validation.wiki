@@ -8,3 +8,6 @@ Fuel\Validation\InvalidRuleException
 
 Fuel\Validation\Generator\Simple
  - VAL-005: No data specified. Please call setData() first.
+
+Fuel\Validation\Validator
+ - VAL-006: A rule should be added before setting a message.
