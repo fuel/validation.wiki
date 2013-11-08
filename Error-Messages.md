@@ -11,3 +11,4 @@ Fuel\Validation\Generator\Simple
 
 Fuel\Validation\Validator
  - VAL-006: A rule should be added before setting a message.
+ - VAL-007: Only FieldInterfaces can be added as a field.
