@@ -15,3 +15,6 @@ Fuel\Validation\Validator
 
 Fuel\Validation\RuleProvider\FromArray
  - VAL-008: $data must be an array or implement the ArrayAccess interface.
+
+Fuel\Validation\Rule\Validator
+ - VAL-009: Provided parameter does not implement ValidatableInterface
